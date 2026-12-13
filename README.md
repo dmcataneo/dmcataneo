@@ -1,5 +1,3 @@
-I build these in my free time, next to my day job.
-
 Small simulators and tools to play with problems I've worked on over the years: delivery logistics, fleet rebalancing, contact center staffing, voice agents and the Spanish mortgage market. They're side projects, nothing too serious, and most of them run in the browser so you can play with them without installing anything.
 
 The interactive versions live here: [dmcataneo.github.io/portfolio](https://dmcataneo.github.io/portfolio/)
